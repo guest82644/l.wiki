@@ -7,6 +7,9 @@ windows 8.1 to 10 theme
 windiws vista theme
 [windows vista.zip](https://github.com/muskumlegarm/l/files/15020641/windows.vista.zip)
 
+windows 11 theme
+[windows 11 fixed.zip](https://github.com/muskumlegarm/l/files/15020857/windows.11.fixed.zip)
+
 
 windows 7 theme
 [2.zip](https://github.com/muskumlegarm/l/files/15020549/2.zip)
@@ -15,6 +18,8 @@ windows 7 theme
 windows beta theme
 [windows 8 beta.zip](https://github.com/muskumlegarm/l/files/15020336/windows.8.beta.zip)
 [windows 7 beta.zip](https://github.com/muskumlegarm/l/files/15020599/windows.7.beta.zip)
+[windows 8 beta 1.zip](https://github.com/muskumlegarm/l/files/15020919/windows.8.beta.1.zip)
+
 
 
 :)
