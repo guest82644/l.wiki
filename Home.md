@@ -20,6 +20,8 @@ windows beta theme
 [windows 7 beta.zip](https://github.com/muskumlegarm/l/files/15020599/windows.7.beta.zip)
 [windows 8 beta 1.zip](https://github.com/muskumlegarm/l/files/15020919/windows.8.beta.1.zip)
 
+indonesian
+[indonesian.zip](https://github.com/muskumlegarm/l/files/15021120/indonesian.zip)
 
 
 :)
