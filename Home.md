@@ -23,5 +23,8 @@ windows beta theme
 indonesian
 [indonesian.zip](https://github.com/muskumlegarm/l/files/15021120/indonesian.zip)
 
+windows classic
+[windows classic.zip](https://github.com/muskumlegarm/l/files/15038407/windows.classic.zip)
+
 
 :)
