@@ -30,4 +30,7 @@ windows classic
 [windows classic.zip](https://github.com/muskumlegarm/l/files/15038407/windows.classic.zip)
 
 
+windows server 2012 r2
+[server_2012r2.zip](https://github.com/muskumlegarm/l/files/15063326/server_2012r2.zip)
+
 :)
