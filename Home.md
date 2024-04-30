@@ -39,4 +39,8 @@ linux mint theme
 [LINUX_FIX.zip](https://github.com/muskumlegarm/l/files/15156704/LINUX_FIX.zip)
 
 
+windows gadget!1!1!
+[v.zip](https://github.com/muskumlegarm/l/files/15162336/v.zip)
+
+
 :)
