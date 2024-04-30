@@ -36,6 +36,7 @@ windows server 2012 r2
 
 linux mint theme
 [linux.zip](https://github.com/muskumlegarm/l/files/15151249/linux.zip)
+[LINUX_FIX.zip](https://github.com/muskumlegarm/l/files/15156704/LINUX_FIX.zip)
 
 
 :)
