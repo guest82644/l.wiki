@@ -39,6 +39,10 @@ linux mint theme
 [LINUX_FIX.zip](https://github.com/muskumlegarm/l/files/15156704/LINUX_FIX.zip)
 
 
+Windows 11 X-Lite
+[5.zip](https://github.com/muskumlegarm/l/files/15235899/5.zip)
+
+
 windows gadget!1!1!
 [v.zip](https://github.com/muskumlegarm/l/files/15162336/v.zip)
 
