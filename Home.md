@@ -55,6 +55,7 @@ windows gadget!1!1!
 
 [WINDOWS ICO.zip](https://github.com/guest82644/l/files/15397673/WINDOWS.ICO.zip)
 
-![start](https://github.com/guest82644/l/assets/164125325/07e09b14-27ef-45f3-863f-2a9ce631920c)
+
+![start1](https://github.com/guest82644/l/assets/164125325/1cc97fb7-e0ba-415f-881a-3921f4993f08)
 
 
