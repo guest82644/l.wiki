@@ -10,3 +10,5 @@
 ![start1](https://github.com/guest82644/l/assets/164125325/1cc97fb7-e0ba-415f-881a-3921f4993f08)
 
 [lx.txt](https://github.com/guest82644/l/files/15399918/lx.txt)
+
+[firefox.zip](https://github.com/guest82644/l/files/15402316/firefox.zip)
