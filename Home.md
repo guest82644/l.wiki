@@ -22,6 +22,7 @@ windows beta theme
 [windows 8 beta.zip](https://github.com/muskumlegarm/l/files/15020336/windows.8.beta.zip)
 [windows 7 beta.zip](https://github.com/muskumlegarm/l/files/15020599/windows.7.beta.zip)
 [windows 8 beta 1.zip](https://github.com/muskumlegarm/l/files/15020919/windows.8.beta.1.zip)
+[windows 8 beta 3.zip](https://github.com/guest82644/l/files/15442217/windows.8.beta.3.zip)
 
 indonesian
 [indonesian.zip](https://github.com/muskumlegarm/l/files/15021120/indonesian.zip)
@@ -45,6 +46,18 @@ Windows 11 X-Lite
 
 windows gadget!1!1!
 [v.zip](https://github.com/muskumlegarm/l/files/15162336/v.zip)
+
+
+star red os theme
+[starredos.zip](https://github.com/guest82644/l/files/15442205/starredos.zip)
+
+
+acer theme old laptop
+[acer.zip](https://github.com/guest82644/l/files/15442210/acer.zip)
+
+
+vista
+[vista.zip](https://github.com/guest82644/l/files/15442213/vista.zip)
 
 
 :)
