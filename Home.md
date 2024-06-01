@@ -23,6 +23,12 @@ windows beta theme
 [windows 7 beta.zip](https://github.com/muskumlegarm/l/files/15020599/windows.7.beta.zip)
 [windows 8 beta 1.zip](https://github.com/muskumlegarm/l/files/15020919/windows.8.beta.1.zip)
 [windows 8 beta 3.zip](https://github.com/guest82644/l/files/15442217/windows.8.beta.3.zip)
+[winbeta1.zip](https://github.com/user-attachments/files/15522128/winbeta1.zip)
+[win_7_beta.zip](https://github.com/user-attachments/files/15522130/win_7_beta.zip)
+[win8aerofix.zip](https://github.com/user-attachments/files/15522131/win8aerofix.zip)
+[win10beta.zip](https://github.com/user-attachments/files/15522133/win10beta.zip)
+
+
 
 indonesian
 [indonesian.zip](https://github.com/muskumlegarm/l/files/15021120/indonesian.zip)
@@ -38,6 +44,9 @@ windows server 2012 r2
 linux mint theme
 [linux.zip](https://github.com/muskumlegarm/l/files/15151249/linux.zip)
 [LINUX_FIX.zip](https://github.com/muskumlegarm/l/files/15156704/LINUX_FIX.zip)
+
+ubuntu theme
+[ubuntu.zip](https://github.com/user-attachments/files/15522142/ubuntu.zip)
 
 
 Windows 11 X-Lite
