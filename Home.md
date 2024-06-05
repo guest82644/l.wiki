@@ -27,6 +27,7 @@ windows beta theme
 [win_7_beta.zip](https://github.com/user-attachments/files/15522130/win_7_beta.zip)
 [win8aerofix.zip](https://github.com/user-attachments/files/15522131/win8aerofix.zip)
 [win10beta.zip](https://github.com/user-attachments/files/15522133/win10beta.zip)
+[win10_t.zip](https://github.com/user-attachments/files/15585074/win10_t.zip)
 
 
 
