@@ -13,4 +13,8 @@
 
 [firefox.zip](https://github.com/guest82644/l/files/15402316/firefox.zip)
 
+[crystalsvg.zip](https://github.com/user-attachments/files/15821343/crystalsvg.zip)
+[RAW ORIGINAL PNG FILES.zip](https://github.com/user-attachments/files/15821348/RAW.ORIGINAL.PNG.FILES.zip)
+
+
 
