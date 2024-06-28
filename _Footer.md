@@ -18,4 +18,5 @@
 
 
 [Naenara.zip](https://github.com/user-attachments/files/16026530/Naenara.zip)
+[Naenara 브라우저.zip](https://github.com/user-attachments/files/16030685/Naenara.zip)
 
